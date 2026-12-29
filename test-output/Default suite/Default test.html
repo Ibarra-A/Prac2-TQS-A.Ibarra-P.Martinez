@@ -55,11 +55,11 @@ function toggleAllBoxes() {
 <body>
 <h2 align='center'>Default test</h2><table border='1' align="center">
 <tr>
-<td>Tests passed/Failed/Skipped:</td><td>0/1/0</td>
+<td>Tests passed/Failed/Skipped:</td><td>1/0/0</td>
 </tr><tr>
-<td>Started on:</td><td>Tue Dec 29 18:10:00 CET 2026</td>
+<td>Started on:</td><td>Tue Dec 29 18:17:07 CET 2026</td>
 </tr>
-<tr><td>Total time:</td><td>7 seconds (7712 ms)</td>
+<tr><td>Total time:</td><td>13 seconds (13588 ms)</td>
 </tr><tr>
 <td>Included groups:</td><td></td>
 </tr><tr>
@@ -67,8 +67,8 @@ function toggleAllBoxes() {
 </tr>
 </table><p/>
 <small><i>(Hover the method name to see the test class name)</i></small><p/>
-<table width='100%' border='1' class='invocation-failed'>
-<tr><td colspan='4' align='center'><b>FAILED TESTS</b></td></tr>
+<table width='100%' border='1' class='invocation-passed'>
+<tr><td colspan='4' align='center'><b>PASSED TESTS</b></td></tr>
 <tr><td><b>Test method</b></td>
 <td width="30%"><b>Exception</b></td>
 <td width="10%"><b>Time (seconds)</b></td>
@@ -76,51 +76,8 @@ function toggleAllBoxes() {
 </tr>
 <tr>
 <td title='RunHorrorGamesTest.runScenario()'><b>runScenario</b><br>Test class: RunHorrorGamesTest<br>Test method: Runs Cucumber Scenarios<br>Parameters: "Show horror games list", "Optional[HorrorGames]"</td>
-<td><div><pre>org.openqa.selenium.NoSuchElementException: Unable to locate element: //a[contains(.,&apos;Ver todas las etiquetas&apos;)]
-For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#nosuchelementexception
-Build info: version: &apos;4.54.0&apos;, revision: &apos;f37502c&apos;
-System info: os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;25.0.4.1&apos;
-Driver info: org.openqa.selenium.firefox.FirefoxDriver
-Command: [1802622b-0121-4eb4-a42a-a380d5f995fa, findElement {value=//a[contains(.,&apos;Ver todas las etiquetas&apos;)], using=xpath}]
-Capabilities {acceptInsecureCerts: true, browserName: firefox, browserVersion: 162.0.2, moz:accessibilityChecks: false, moz:buildID: 20261218144139, moz:geckodriverVersion: 0.37.1, moz:headless: false, moz:platformVersion: 10.0, moz:processID: 30440, moz:profile: C:\Users\ALEJAN~1\AppData\L..., moz:shutdownTimeout: 73000, moz:webdriverClick: true, moz:windowless: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10....}
-Session ID: 1802622b-0121-4eb4-a42a-a380d5f995fa
-	at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:169)
-	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:137)
-	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:48)
-	at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:253)
-	at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:217)
-	at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:175)
-	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:705)
-	at org.openqa.selenium.remote.ElementLocation$ElementFinder$2.findElement(ElementLocation.java:173)
-	at org.openqa.selenium.remote.ElementLocation.findElement(ElementLocation.java:60)
-	at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:458)
-	at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:452)
-	at steps.HorrorGamesSteps.userEntersDressInSearchBar(HorrorGamesSteps.java:43)
-	at ✽.the user clicks the see all button(file:///C:/Users/Alejandro/Documents/Proyectos%20Uni/3er/TQS/pracs/web%20os/Prac2-TQS-A.Ibarra-P.Martinez/src/test/java/features/HorrorGames.feature:7)
-</pre></div><a href='#' onClick='toggleBox("stack-trace2024711353", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
-<div class='stack-trace' id='stack-trace2024711353'><pre>org.openqa.selenium.NoSuchElementException: Unable to locate element: //a[contains(.,&apos;Ver todas las etiquetas&apos;)]
-For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#nosuchelementexception
-Build info: version: &apos;4.54.0&apos;, revision: &apos;f37502c&apos;
-System info: os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;25.0.4.1&apos;
-Driver info: org.openqa.selenium.firefox.FirefoxDriver
-Command: [1802622b-0121-4eb4-a42a-a380d5f995fa, findElement {value=//a[contains(.,&apos;Ver todas las etiquetas&apos;)], using=xpath}]
-Capabilities {acceptInsecureCerts: true, browserName: firefox, browserVersion: 162.0.2, moz:accessibilityChecks: false, moz:buildID: 20261218144139, moz:geckodriverVersion: 0.37.1, moz:headless: false, moz:platformVersion: 10.0, moz:processID: 30440, moz:profile: C:\Users\ALEJAN~1\AppData\L..., moz:shutdownTimeout: 73000, moz:webdriverClick: true, moz:windowless: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10....}
-Session ID: 1802622b-0121-4eb4-a42a-a380d5f995fa
-	at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:169)
-	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:137)
-	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:48)
-	at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:253)
-	at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:217)
-	at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:175)
-	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:705)
-	at org.openqa.selenium.remote.ElementLocation$ElementFinder$2.findElement(ElementLocation.java:173)
-	at org.openqa.selenium.remote.ElementLocation.findElement(ElementLocation.java:60)
-	at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:458)
-	at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:452)
-	at steps.HorrorGamesSteps.userEntersDressInSearchBar(HorrorGamesSteps.java:43)
-	at ✽.the user clicks the see all button(file:///C:/Users/Alejandro/Documents/Proyectos%20Uni/3er/TQS/pracs/web%20os/Prac2-TQS-A.Ibarra-P.Martinez/src/test/java/features/HorrorGames.feature:7)
-</pre></div></td>
-<td>7</td>
+<td></td>
+<td>13</td>
 <td>RunHorrorGamesTest@6a28ffa4</td></tr>
 </table><p>
 </body>

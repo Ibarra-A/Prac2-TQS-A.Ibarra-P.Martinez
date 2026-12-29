@@ -1,27 +1,27 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<testng-results ignored="0" total="1" passed="0" failed="1" skipped="0">
+<testng-results ignored="0" total="1" passed="1" failed="0" skipped="0">
   <reporter-output>
   </reporter-output>
-  <suite started-at="2026-12-29T18:10:00 CET" name="Default suite" finished-at="2026-12-29T18:10:08 CET" duration-ms="7712">
+  <suite started-at="2026-12-29T18:17:07 CET" name="Default suite" finished-at="2026-12-29T18:17:21 CET" duration-ms="13588">
     <groups>
       <group name="cucumber">
         <method signature="AbstractTestNGCucumberTests.runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:RunHorrorGamesTest@6a28ffa4]" name="runScenario" class="io.cucumber.testng.AbstractTestNGCucumberTests"/>
       </group> <!-- cucumber -->
     </groups>
-    <test started-at="2026-12-29T18:10:00 CET" name="Default test" finished-at="2026-12-29T18:10:08 CET" duration-ms="7712">
+    <test started-at="2026-12-29T18:17:07 CET" name="Default test" finished-at="2026-12-29T18:17:21 CET" duration-ms="13588">
       <class name="RunHorrorGamesTest">
-        <test-method is-config="true" signature="setUpClass(org.testng.ITestContext)[pri:0, instance:RunHorrorGamesTest@6a28ffa4]" started-at="2026-12-29T18:10:00 CET" name="setUpClass" finished-at="2026-12-29T18:10:00 CET" duration-ms="146" status="PASS">
+        <test-method is-config="true" signature="setUpClass(org.testng.ITestContext)[pri:0, instance:RunHorrorGamesTest@6a28ffa4]" started-at="2026-12-29T18:17:07 CET" name="setUpClass" finished-at="2026-12-29T18:17:07 CET" duration-ms="147" status="PASS">
           <params>
             <param index="0">
               <value>
-                <![CDATA[org.testng.TestRunner@c65a5ef]]>
+                <![CDATA[org.testng.TestRunner@290b1b2e]]>
               </value>
             </param>
           </params>
           <reporter-output>
           </reporter-output>
         </test-method> <!-- setUpClass -->
-        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:RunHorrorGamesTest@6a28ffa4]" started-at="2026-12-29T18:10:00 CET" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2026-12-29T18:10:07 CET" duration-ms="7527" status="FAIL">
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:RunHorrorGamesTest@6a28ffa4]" started-at="2026-12-29T18:17:07 CET" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2026-12-29T18:17:21 CET" duration-ms="13412" status="PASS">
           <params>
             <param index="0">
               <value>
@@ -34,46 +34,10 @@
               </value>
             </param>
           </params>
-          <exception class="org.openqa.selenium.NoSuchElementException">
-            <message>
-              <![CDATA[Unable to locate element: //a[contains(.,'Ver todas las etiquetas')]
-For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#nosuchelementexception
-Build info: version: '4.54.0', revision: 'f37502c'
-System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '25.0.4.1'
-Driver info: org.openqa.selenium.firefox.FirefoxDriver
-Command: [1802622b-0121-4eb4-a42a-a380d5f995fa, findElement {value=//a[contains(.,'Ver todas las etiquetas')], using=xpath}]
-Capabilities {acceptInsecureCerts: true, browserName: firefox, browserVersion: 162.0.2, moz:accessibilityChecks: false, moz:buildID: 20261218144139, moz:geckodriverVersion: 0.37.1, moz:headless: false, moz:platformVersion: 10.0, moz:processID: 30440, moz:profile: C:\Users\ALEJAN~1\AppData\L..., moz:shutdownTimeout: 73000, moz:webdriverClick: true, moz:windowless: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10....}
-Session ID: 1802622b-0121-4eb4-a42a-a380d5f995fa]]>
-            </message>
-            <full-stacktrace>
-              <![CDATA[org.openqa.selenium.NoSuchElementException: Unable to locate element: //a[contains(.,'Ver todas las etiquetas')]
-For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#nosuchelementexception
-Build info: version: '4.54.0', revision: 'f37502c'
-System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '25.0.4.1'
-Driver info: org.openqa.selenium.firefox.FirefoxDriver
-Command: [1802622b-0121-4eb4-a42a-a380d5f995fa, findElement {value=//a[contains(.,'Ver todas las etiquetas')], using=xpath}]
-Capabilities {acceptInsecureCerts: true, browserName: firefox, browserVersion: 162.0.2, moz:accessibilityChecks: false, moz:buildID: 20261218144139, moz:geckodriverVersion: 0.37.1, moz:headless: false, moz:platformVersion: 10.0, moz:processID: 30440, moz:profile: C:\Users\ALEJAN~1\AppData\L..., moz:shutdownTimeout: 73000, moz:webdriverClick: true, moz:windowless: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10....}
-Session ID: 1802622b-0121-4eb4-a42a-a380d5f995fa
-at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:169)
-at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:137)
-at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:48)
-at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:253)
-at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:217)
-at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:175)
-at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:705)
-at org.openqa.selenium.remote.ElementLocation$ElementFinder$2.findElement(ElementLocation.java:173)
-at org.openqa.selenium.remote.ElementLocation.findElement(ElementLocation.java:60)
-at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:458)
-at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:452)
-at steps.HorrorGamesSteps.userEntersDressInSearchBar(HorrorGamesSteps.java:43)
-at ✽.the user clicks the see all button(file:///C:/Users/Alejandro/Documents/Proyectos%20Uni/3er/TQS/pracs/web%20os/Prac2-TQS-A.Ibarra-P.Martinez/src/test/java/features/HorrorGames.feature:7)
-]]>
-            </full-stacktrace>
-          </exception> <!-- org.openqa.selenium.NoSuchElementException -->
           <reporter-output>
           </reporter-output>
         </test-method> <!-- runScenario -->
-        <test-method is-config="true" signature="tearDownClass()[pri:0, instance:RunHorrorGamesTest@6a28ffa4]" started-at="2026-12-29T18:10:07 CET" name="tearDownClass" finished-at="2026-12-29T18:10:08 CET" duration-ms="11" status="PASS">
+        <test-method is-config="true" signature="tearDownClass()[pri:0, instance:RunHorrorGamesTest@6a28ffa4]" started-at="2026-12-29T18:17:21 CET" name="tearDownClass" finished-at="2026-12-29T18:17:21 CET" duration-ms="5" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- tearDownClass -->
