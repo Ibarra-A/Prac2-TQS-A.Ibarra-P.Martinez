@@ -2,46 +2,46 @@
 <testng-results ignored="0" total="1" passed="1" failed="0" skipped="0">
   <reporter-output>
   </reporter-output>
-  <suite started-at="2027-01-02T13:28:20 CET" name="Default suite" finished-at="2027-01-02T13:28:30 CET" duration-ms="9429">
+  <suite started-at="2027-01-02T13:55:31 CET" name="Default suite" finished-at="2027-01-02T13:55:44 CET" duration-ms="12603">
     <groups>
       <group name="cucumber">
-        <method signature="AbstractTestNGCucumberTests.runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:RunEAFC27Test@4550bb58]" name="runScenario" class="io.cucumber.testng.AbstractTestNGCucumberTests"/>
+        <method signature="AbstractTestNGCucumberTests.runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:RunNomInvalid@4550bb58]" name="runScenario" class="io.cucumber.testng.AbstractTestNGCucumberTests"/>
       </group> <!-- cucumber -->
     </groups>
-    <test started-at="2027-01-02T13:28:20 CET" name="Default test" finished-at="2027-01-02T13:28:30 CET" duration-ms="9429">
-      <class name="RunEAFC27Test">
-        <test-method is-config="true" signature="setUpClass(org.testng.ITestContext)[pri:0, instance:RunEAFC27Test@4550bb58]" started-at="2027-01-02T13:28:20 CET" name="setUpClass" finished-at="2027-01-02T13:28:21 CET" duration-ms="323" status="PASS">
+    <test started-at="2027-01-02T13:55:31 CET" name="Default test" finished-at="2027-01-02T13:55:44 CET" duration-ms="12603">
+      <class name="RunNomInvalid">
+        <test-method is-config="true" signature="setUpClass(org.testng.ITestContext)[pri:0, instance:RunNomInvalid@4550bb58]" started-at="2027-01-02T13:55:31 CET" name="setUpClass" finished-at="2027-01-02T13:55:32 CET" duration-ms="335" status="PASS">
           <params>
             <param index="0">
               <value>
-                <![CDATA[org.testng.TestRunner@5489c777]]>
+                <![CDATA[org.testng.TestRunner@4fbdc0f0]]>
               </value>
             </param>
           </params>
           <reporter-output>
           </reporter-output>
         </test-method> <!-- setUpClass -->
-        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:RunEAFC27Test@4550bb58]" started-at="2027-01-02T13:28:21 CET" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2027-01-02T13:28:30 CET" duration-ms="9042" status="PASS">
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:RunNomInvalid@4550bb58]" started-at="2027-01-02T13:55:32 CET" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2027-01-02T13:55:44 CET" duration-ms="12212" status="PASS">
           <params>
             <param index="0">
               <value>
-                <![CDATA["Search the EA FC game"]]>
+                <![CDATA["Buscar un texto inexistente y verificar que no hay resultados"]]>
               </value>
             </param>
             <param index="1">
               <value>
-                <![CDATA["Optional[EAFC27]"]]>
+                <![CDATA["Optional[Busqueda sin resultados en Steam]"]]>
               </value>
             </param>
           </params>
           <reporter-output>
           </reporter-output>
         </test-method> <!-- runScenario -->
-        <test-method is-config="true" signature="tearDownClass()[pri:0, instance:RunEAFC27Test@4550bb58]" started-at="2027-01-02T13:28:30 CET" name="tearDownClass" finished-at="2027-01-02T13:28:30 CET" duration-ms="15" status="PASS">
+        <test-method is-config="true" signature="tearDownClass()[pri:0, instance:RunNomInvalid@4550bb58]" started-at="2027-01-02T13:55:44 CET" name="tearDownClass" finished-at="2027-01-02T13:55:44 CET" duration-ms="11" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- tearDownClass -->
-      </class> <!-- RunEAFC27Test -->
+      </class> <!-- RunNomInvalid -->
     </test> <!-- Default test -->
   </suite> <!-- Default suite -->
 </testng-results>
