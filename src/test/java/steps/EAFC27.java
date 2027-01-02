@@ -49,6 +49,8 @@ public class EAFC27 {
 		String title = driver.findElement(By.cssSelector(".search_name.ellipsis")).getText();
 
 		Assert.assertEquals(title,"EA SPORTS FC™ 27");
+		
+		driver.quit();
 	
 	}
 
